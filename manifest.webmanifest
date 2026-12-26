@@ -1,0 +1,18 @@
+{
+  "name": "青莲玉珠 · 3D 江南庭院祖玛",
+  "short_name": "青莲玉珠",
+  "description": "立体微缩江南水乡庭院 3D 祖玛弹珠连消小游戏",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#1B4B52",
+  "theme_color": "#1E5B62",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
