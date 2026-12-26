@@ -1,4 +1,4 @@
-const name='zuma-courtyard-3d-jade3';
+const name='zuma-courtyard-3d-jade4';
 self.oninstall=e=>e.waitUntil(self.skipWaiting());
 self.onactivate=e=>e.waitUntil((async()=>{
  for(const key of await caches.keys())if(key.startsWith('zuma-courtyard-3d-')&&key!==name)await caches.delete(key);
