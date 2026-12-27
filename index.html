@@ -60,6 +60,7 @@
       </div>
 
       <div class="home-sub-row">
+        <button class="silk-btn" id="btn-home-daily">每日一局</button>
         <button class="silk-btn" id="btn-home-levels">庭院选关</button>
         <button class="silk-btn" id="btn-home-guide">玩法</button>
         <button class="silk-btn" id="journal">游园录</button>
@@ -85,9 +86,12 @@
         <div class="jade-pill progress-pill">
           <div class="progress-track">
             <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
-            <span class="star-notch" style="left: 35%"></span>
-            <span class="star-notch" style="left: 70%"></span>
           </div>
+          <span class="hud-stars" id="hud-stars" aria-label="当前星级">
+            <svg class="hud-star" data-s="1" viewBox="0 0 24 24" width="14" height="14"><path d="M12 2.5l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17l-5.7 3.1 1.1-6.4-4.6-4.5 6.4-.9z"/></svg>
+            <svg class="hud-star" data-s="2" viewBox="0 0 24 24" width="14" height="14"><path d="M12 2.5l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17l-5.7 3.1 1.1-6.4-4.6-4.5 6.4-.9z"/></svg>
+            <svg class="hud-star" data-s="3" viewBox="0 0 24 24" width="14" height="14"><path d="M12 2.5l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17l-5.7 3.1 1.1-6.4-4.6-4.5 6.4-.9z"/></svg>
+          </span>
           <span class="score-num" id="score-text">0</span>
         </div>
         <div class="combo-badge hidden" id="combo-badge">连消 ×2</div>
@@ -163,6 +167,6 @@ function fail(msg){
 stage('正在启动游戏');
 window.addEventListener('error',function(e){if(e.target.tagName==='SCRIPT'||e.message)fail('游戏脚本启动失败')},true)
 </script>
-<script defer src="./game-M53FTN42.js"></script>
+<script defer src="./game-R4IVO2II.js"></script>
 </body>
 </html>
